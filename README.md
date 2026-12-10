@@ -39,10 +39,9 @@ Atualmente estudo para me tornar um desenvolvedor fullstack, focado em construir
 
 ## Outros interesses
 
-- 😴 Dormir
-- 🚀 Explorar novas tecnologias e inovação
-- 🎵 Ouvir música — sempre!
-- 🌎 Aprender línguas
+- Esportes
+-  Explorar novas tecnologias
+-  Aprender línguas
 
 ---
 
